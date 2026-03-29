@@ -40,10 +40,9 @@ return records;
 }
 
 let data=[
-...process("Kolhapur"),
-...process("Karvir")
+...process("Ichalkaranji")
 ];
 
 fs.writeFileSync("data.json",JSON.stringify(data));
 
-console.log("combined JSON created");
+console.log("Ichalkaranji JSON created");
